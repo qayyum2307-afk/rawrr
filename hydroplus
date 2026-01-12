@@ -1,0 +1,17 @@
+smarthydroplus-site/
+  index.html
+  product.html
+  how-it-works.html
+  personalization.html
+  pricing.html
+  faq.html
+  about.html
+  privacy.html
+  assets/
+    css/
+      styles.css
+    js/
+      main.js
+    img/
+      hero-bottle.png   (optional)
+      logo.svg          (optional)
